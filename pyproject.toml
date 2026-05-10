@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-list-members"
+version = "0.1.0"
+description = "CLI tool to fetch all members from an X (Twitter) List"
+readme = "README.md"
+license = {text = "MIT"}
+keywords = ["x-api", "twitter", "cli", "list-members"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+]
+
+[project.scripts]
+x-list-members = "x_list_members.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/epheiamoe/x-list-members"
+
+[tool.setuptools.packages.find]
+where = ["src"]
